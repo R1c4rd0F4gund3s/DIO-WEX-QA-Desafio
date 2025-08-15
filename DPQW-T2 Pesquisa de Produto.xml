@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<project>
+    <projectId>10003</projectId>
+    <projectKey>DPQW</projectKey>
+    <exportDate>2025-08-15 16:17:32 UTC</exportDate>
+    <folders>
+        <folder fullPath="Carrinho de compras" index="1"/>
+    </folders>
+    <testCases>
+        <testCase id="254984055" key="DPQW-T2">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Ricardo Fagundes</createdBy>
+            <createdOn>2025-08-15 00:47:34 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Carrinho de compras]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Pesquisa de Produto]]></name>
+            <objective><![CDATA[Pesquisar por um produto que existe no cat&aacute;logo]]></objective>
+            <owner>619535d7744c4d006956e5cf</owner>
+            <precondition><![CDATA[Produto deve existir no cat&aacute;logo]]></precondition>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="bdd">
+                <details><![CDATA[Given que o usuário está na página inicial
+And existem produtos no catálogo
+When ele digita "Tênis Esportivo" na barra de pesquisa
+And clica no botão de pesquisa
+Then uma lista de resultados deve ser exibida
+And os resultados devem incluir o "Tênis Esportivo"]]></details>
+            </testScript>
+        </testCase>
+    </testCases>
+</project>

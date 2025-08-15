@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<project>
+    <projectId>10003</projectId>
+    <projectKey>DPQW</projectKey>
+    <exportDate>2025-08-15 16:15:18 UTC</exportDate>
+    <folders>
+        <folder fullPath="Login" index="0"/>
+    </folders>
+    <testCases>
+        <testCase id="254971948" key="DPQW-T1">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Ricardo Fagundes</createdBy>
+            <createdOn>2025-08-14 19:58:32 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Cadastro de Novo Usuário]]></name>
+            <objective><![CDATA[​Efetuar o cadastro de um novo usu&aacute;rio no sistema.]]></objective>
+            <owner>619535d7744c4d006956e5cf</owner>
+            <precondition><![CDATA[O usu&aacute;rio n&atilde;o pode j&aacute; estar cadastrado.]]></precondition>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="bdd">
+                <details><![CDATA[Given que o usuário está na página de cadastro
+When ele preenche os campos com dados válidos: "email@teste.com", "Nome Teste", "Senha123"
+And clica no botão "Criar Conta"
+Then o usuário deve ver uma mensagem de sucesso "Conta criada com sucesso!"
+And o sistema deve redirecioná-lo para a página de login]]></details>
+            </testScript>
+        </testCase>
+    </testCases>
+</project>
